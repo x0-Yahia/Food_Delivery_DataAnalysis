@@ -164,4 +164,3 @@ You can also upload the notebook and CSV file to Google Colab, keeping both file
 
 - The notebook was executed successfully with the included CSV file, and its outputs are saved in the notebook.
 - The visualizations in this README are exported from that execution.
-- Before making the repository public, confirm that you have permission to redistribute the dataset. If the dataset is restricted, remove `Food_Delivery.csv` and update the setup instructions accordingly.
